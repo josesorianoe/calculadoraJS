@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Calculadora JS</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <form id="calculadora">
+    <input id="pantalla" type="text" readonly value="0" />
+
+    <table>
+      <tr>
+        <td><button type="button" data-operacion="limpiar">C</button></td>
+        <td><button type="button" data-operacion="raiz">√</button></td>
+        <td><button type="button" data-operacion="potencia">^</button></td>
+        <td><button type="button" data-operacion="resto">%</button></td>
+      </tr>
+      <tr>
+        <td><button type="button" data-digito="7">7</button></td>
+        <td><button type="button" data-digito="8">8</button></td>
+        <td><button type="button" data-digito="9">9</button></td>
+        <td><button type="button" data-operacion="dividir">÷</button></td>
+      </tr>
+      <tr>
+        <td><button type="button" data-digito="4">4</button></td>
+        <td><button type="button" data-digito="5">5</button></td>
+        <td><button type="button" data-digito="6">6</button></td>
+        <td><button type="button" data-operacion="multiplicar">×</button></td>
+      </tr>
+      <tr>
+        <td><button type="button" data-digito="1">1</button></td>
+        <td><button type="button" data-digito="2">2</button></td>
+        <td><button type="button" data-digito="3">3</button></td>
+        <td><button type="button" data-operacion="restar">−</button></td>
+      </tr>
+      <tr>
+        <td><button type="button" data-digito="0">0</button></td>
+        <td><button type="button" data-digito=".">.</button></td>
+        <td><button type="submit" id="igual"> = </button></td>
+        <td><button type="button" data-operacion="sumar">+</button></td>
+      </tr>
+    </table>
+  </form>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
